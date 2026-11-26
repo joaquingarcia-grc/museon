@@ -293,6 +293,21 @@ La función de copia de seguridad realiza las siguientes tareas:
 
 El archivo ZIP se genera temporalmente dentro de `writable/`. Se recomienda guardar la copia descargada en un lugar seguro y comprobar periódicamente que pueda abrirse.
 
+### Restaurar una copia de seguridad
+
+Para recuperar una copia de seguridad de Museon mediante phpMyAdmin:
+
+1. Descomprimir el archivo ZIP descargado.
+2. Abrir phpMyAdmin y seleccionar la base de datos `museo`.
+3. Entrar en la pestaña **Importar**.
+4. Seleccionar el archivo `base_de_datos.sql` extraído del ZIP.
+5. En las opciones de importación, desmarcar la casilla **Foreign key checks** (comprobación de claves foráneas).
+6. Ejecutar la importación y esperar a que phpMyAdmin confirme que finalizó correctamente.
+
+**Importante:** desmarcar **Foreign key checks** es necesario para que la restauración pueda eliminar y volver a crear las tablas aunque existan relaciones entre ellas. El archivo SQL también incluye instrucciones para desactivar y reactivar la comprobación de claves foráneas, pero se debe mantener desmarcada esa opción de phpMyAdmin durante la importación.
+
+El ZIP también contiene la carpeta `images`, que debe conservarse al recuperar los archivos multimedia. Copiar su contenido a la ubicación correspondiente del proyecto, manteniendo la estructura de carpetas y los nombres de archivo.
+
 ## 10. Estructura general del proyecto
 
 ```text
