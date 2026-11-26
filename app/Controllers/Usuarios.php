@@ -551,7 +551,6 @@ class Usuarios extends BaseController{
         }
         // Carpetas reales dentro de public/objetos_multimedia/ que se van a meter en el zip
         $carpetas = [
-            'file' => FCPATH . 'objetos_multimedia/files/',
             'images' => FCPATH . 'objetos_multimedia/images/'
         ];
         // Crear ZIP (se guarda temporalmente en writable con nombre único para que nunca se reutilice uno viejo)
@@ -565,7 +564,7 @@ class Usuarios extends BaseController{
         }
         // 1. Exportar base de datos
         $db = db_connect();  //https://codeigniter4.github.io/CodeIgniter4/develop/database/metadata.html funtes de referencia
-        $sql = '';
+        $sql = "SET FOREIGN_KEY_CHECKS = 0;\n\n";
         // Recorremos todas las tablas de la base
         foreach ($db->listTables() as $tabla) {
             // Traemos el create table de la tabla actual
@@ -586,6 +585,8 @@ class Usuarios extends BaseController{
             }
             $sql .= "\n";
         }
+        // Reactivamos la comprobación de claves foráneas al final del SQL
+$sql .= "\nSET FOREIGN_KEY_CHECKS = 1;\n";
         // Metemos el sql dentro del zip como un archivo
         $zip->addFromString('base_de_datos.sql', $sql);
         // 2. Incorporar archivos e imágenes
