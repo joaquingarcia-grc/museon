@@ -551,6 +551,7 @@ class Usuarios extends BaseController{
         }
         // Carpetas reales dentro de public/objetos_multimedia/ que se van a meter en el zip
         $carpetas = [
+            'file' => FCPATH . 'objetos_multimedia/file/',
             'images' => FCPATH . 'objetos_multimedia/images/'
         ];
         // Crear ZIP (se guarda temporalmente en writable con nombre único para que nunca se reutilice uno viejo)
