@@ -17,15 +17,13 @@
     <!-- Custom styles for this template-->
     <link href="<?php echo base_url();?>vendor/css/sb-admin-2.min.css" rel="stylesheet">
     <!-- cdn de data table -->
-    <link href="https://cdn.datatables.net/v/dt/jszip-3.10.1/dt-2.3.8/b-3.2.6/b-html5-3.2.6/datatables.min.css" rel="stylesheet" integrity="sha384-KqCux+UMRtmKJpx+3FvAaZ0245U9Ef/GVNvlKYMhDvODlThuTnGhxo1hmcmyTIkw" crossorigin="anonymous">
+    <link href="<?php echo base_url();?>vendor/archivos_locales/DataTables/datatables.min.css" rel="stylesheet">
     <!-- Icono de la pagina -->
     <link rel="shortcut icon" href="<?php echo base_url();?>imagenes/favicon/favicon.ico/"type="image/x-icon">
     <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="<?php echo base_url();?>vendor/archivos_locales/bootstrap-5.3.9-dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Libreria de iconos -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="<?php echo base_url();?>vendor/archivos_locales/bootstrap-icons-1.13.1/bootstrap-icons.min.css">
     <link href="<?php echo base_url();?>vendor/css/cssproyecto/datatable-buttons.css?v=<?php echo filemtime(FCPATH . 'vendor/css/cssproyecto/datatable-buttons.css'); ?>" rel="stylesheet" type="text/css">
     <link  href="<?php echo base_url();?>vendor/css/cssproyecto/toatscss.css" rel="stylesheet" type="text/css">
     <link  href="<?php echo base_url();?>vendor/css/cssproyecto/barra.css" rel="stylesheet" type="text/css">

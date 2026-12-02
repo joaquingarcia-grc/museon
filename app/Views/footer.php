@@ -46,16 +46,12 @@
     <script src="<?php echo base_url();?>vendor/js/chart-area-demo.js"></script>
     <script src="vendor/js/chart-pie-demo.js"></script>
     <!--script de data table-->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js" integrity="sha384-VFQrHzqBh5qiJIU0uGU5CIW3+OWpdGGJM9LBnGbuIH2mkICcFZ7lPd/AAtI7SNf7" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js" integrity="sha384-/RlQG9uf0M2vcTw3CX7fbqgbj/h8wKxw7C3zu9/GxcBPRKOEcESxaxufwRXqzq6n" crossorigin="anonymous"></script>
-    <script src="https://cdn.datatables.net/v/dt/jszip-3.10.1/dt-2.3.8/b-3.2.6/b-html5-3.2.6/datatables.min.js" integrity="sha384-EeU0n4QZjxAoReXoJNbWIsbYCFLxs2/K2hduD34zPKu6IIhf91rgg8v/AR12rnk0" crossorigin="anonymous"></script>
-    <script src="https://cdn.datatables.net/v/dt/jszip-3.10.1/dt-2.3.8/b-3.2.6/b-html5-3.2.6/datatables.min.js" integrity="sha384-EeU0n4QZjxAoReXoJNbWIsbYCFLxs2/K2hduD34zPKu6IIhf91rgg8v/AR12rnk0" crossorigin="anonymous"></script>
-    <script src="https://cdn.datatables.net/buttons/3.2.6/js/buttons.print.min.js"></script>
+    <script src="<?php echo base_url();?>vendor/archivos_locales/DataTables/datatables.min.js"></script>
 
 
     <!-- Bootstrap JS -->
     <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="<?php echo base_url();?>vendor/archivos_locales/bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
 
 
     <script>
@@ -68,9 +64,9 @@
         const permiso_USR = <?= json_encode(session()->get('permisos')['usuario'])?>;
         const permiso_SAL = <?= json_encode(session()->get('permisos')['sala']) ?>;
     </script>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanillajs-datepicker@1.3.4/dist/css/datepicker-bs5.min.css">
-    <script src="https://cdn.jsdelivr.net/npm/vanillajs-datepicker@1.3.4/dist/js/datepicker-full.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/vanillajs-datepicker@1.3.4/dist/js/locales/es.min.js"></script>
+    <link rel="stylesheet" href="<?php echo base_url();?>vendor/archivos_locales/datepicker/datepicker-bs5.min.css">
+    <script src="<?php echo base_url();?>vendor/archivos_locales/datepicker/datepicker-full.min.js"></script>
+    <script src="<?php echo base_url();?>vendor/archivos_locales/datepicker/es.min.js"></script>
     
     <script type="application/json" id="datosObjeto">
         <?php
